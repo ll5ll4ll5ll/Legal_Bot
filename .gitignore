@@ -1,0 +1,9 @@
+.env
+__pycache__/
+.idea/
+.gigaide/
+test*.py
+venv/
+data/
+credentials.json
+credentials.json.bak
